@@ -1,0 +1,13 @@
+name: actionscode
+on: workflow_dispatch
+jobs:
+  actions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: actionsdemo
+        uses: actions/checkout@v4
+      - name: print index html
+        run: cat index.html
+         
+      
+    
